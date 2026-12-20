@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#05080c">
+  <title>Окно. Сотри иней</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stage" id="stage">
+    <canvas id="under" width="896" height="1200"></canvas>
+    <canvas id="over" width="896" height="1200"></canvas>
+    <p class="hint" id="hint">По стеклу стирает. По раме вбок меняет вид.</p>
+    <p class="name" id="name" hidden></p>
+    <p class="wait" id="wait">Собираю окно…</p>
+  </div>
+  <div class="dots" id="dots" role="tablist" aria-label="Вид за стеклом"></div>
+  <button type="button" class="pill mic" id="blow">Мик</button>
+  <button type="button" class="pill frost" id="reset">Иней</button>
+  <p class="note" id="note" hidden></p>
+  <script src="app.js"></script>
+</body>
+</html>
